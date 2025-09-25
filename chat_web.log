@@ -1,0 +1,530 @@
+
+--- 2025-09-16 20:10:00 ---
+Q: what is document printing system?
+
+[Retrieved Sources]
+- URS_DOCUMENT_PRINTING_SYSTEM___P1.pdf (chunk 0) → rage LOT 1U> [DOCUMENT PRINTING SYTEM] Release 1.00 User Requirements Specifications (URS) sign-off Version 2.00 Status / Remarks |_| Automation of contracts ion of contracts for all all facilities an...
+- URS_DOCUMENT_PRINTING_SYSTEM___P1.pdf (chunk 6) → both words and numerical values. BACK PAGE 1.9.3 Client’s name — link from the Availment sheet 1.9.4 Witness —- The system leaves this blank if the documentation is classified as “initial documentatio...
+- URS_DOCUMENT_PRINTING_SYSTEM___P1.pdf (chunk 9) → to client’s name; link from the Availment Sheet 1.18.5 Signatory — link to the availment sheet or the system allows the LAA to edit and add the Signatory's position/designation. 1.18.6 Designation - l...
+
+Answer: According to the provided context, the Document Printing System is a system that automates the process of printing documents, including both words and numerical values. It also provides features such as linking client information from an Availment sheet and allowing for editing and adding signatory's position/designation. The system aims to simplify the document printing process for all facilities and complete the documentation efficiently.
+
+--- 2025-09-16 20:10:40 ---
+Q: what are the functional requirements?
+
+[Retrieved Sources]
+- URS_DOCUMENT_PRINTING_SYSTEM___P1.pdf (chunk 0) → rage LOT 1U> [DOCUMENT PRINTING SYTEM] Release 1.00 User Requirements Specifications (URS) sign-off Version 2.00 Status / Remarks |_| Automation of contracts ion of contracts for all all facilities an...
+- Maria_Victoria_Kintanar_CV.pdf (chunk 0) → MARIA VICTORIA C. KINTANAR Data & Process Analysis | IT Transformation | System Integration | Process Excellence 📧 vckintanar@gmail.com | 📱 (0998) 884-3947 Profile Results-driven IT professional with ...
+- docs/company_overview.txt (chunk 0) → {\rtf1\ansi\ansicpg1252\cocoartf2822 \cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;} {\colortbl;\red255\green255\blue255;} {\*\expandedcolortbl;;} \margl1440\margr1440\vieww...
+
+Answer: Based on the provided context, specifically the [URS_DOCUMENT_PRINTING_SYSTEM___P1.pdf | chunk 0] document, the functional requirements for the Document Printing System are:
+
+* Automation of contracts ion of contracts for all facilities
+* Completion of Document Printing
+
+These requirements are mentioned in the "Release 1.00 User Requirements Specifications (URS) sign-off Version 2.00" document under the "Status / Remarks" section.
+
+Note that there is no explicit mention of functional requirements in the other provided documents ([Maria_Victoria_Kintanar_CV.pdf | chunk 0] and [docs/company_overview.txt | chunk 0]).
+
+--- 2025-09-16 21:21:03 ---
+Q: what is the status of 2025-00365?
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 9) → Cancelled RYAN CHRISTIAN MASBANG 2025-00100 INC-94193 AMSCORE [Web] Deployed [PROD] ANGELO DELIN REYMART REANZARES ANGEL LUIS GUDA 2025-00098 INC-94033 AMSCORE [Web] Deployed [PROD] ANGELO DELIN REYMA...
+- ctrf.xlsx (chunk 68) → MANILA 2022-00143 INC-78938 CIS (Outsystems) [Web] Deployed [PROD] ROQUE ANTONIO PANTUA RONNIE SALVATIERRA KYLE ROBIN YANG 2022-00142 INC-78485 RAMS [Web] Deployed [PROD] MARK HARVEY HERMANO ALLEN NOR...
+- ctrf.xlsx (chunk 75) → BUGAOAN 2021-00524 SSR 2021-0026 / 2021-0365 FMMS [Web] Deployed [PROD] ALLEN NORMAN CAHATOL MARK HARVEY HERMANO MARK CHRISTIAN PANTALEON 2021-00523 INC-78444 NAV FIS [NAVISION App] Deployed [PROD] LE...
+
+Answer: Based on the provided context, there is no information about a specific record with the ID "2025-00365". The records provided only include IDs starting from "2022-" and "2021-", but not "2025-". Therefore, I cannot determine the status of 2025-00365.
+
+--- 2025-09-16 21:21:53 ---
+Q: ctrf# 2025-00365 status
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 12) → IN-28877 EOD [Legacy] Deployed [PROD] RONNIE SALVATIERRA JASON VILLAMIN PRINCESS ANNE MANILA 2025-00005 2024-0429 FMMS [Web] For UAT Endorsement GERWIN GENEROSO JOPET MEDINA KENJHI MALOLES 2025-00004 ...
+- ctrf.xlsx (chunk 8) → REGIDOR 2025-00132 94281 FMMS [Web] Deployed [PROD] GERWIN GENEROSO JOPET MEDINA KENJHI MALOLES 2025-00131 INC-94055 AMSDW [Web] Deployed [PROD] JOHN DAVID SEMANA JASON VILLAMIN MARK CHRISTIAN PANTALE...
+
+Answer: According to the provided context, there is no record of a CTRF# with the number 2025-00365. The available records only go up to 2025-00132 and 2025-00005.
+
+However, if you're looking for information on the status of other CTRFs, I can help you with that!
+
+--- 2025-09-16 21:28:19 ---
+Q: what is ctrf# 2025-00365 status?
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 12) → IN-28877 EOD [Legacy] Deployed [PROD] RONNIE SALVATIERRA JASON VILLAMIN PRINCESS ANNE MANILA 2025-00005 2024-0429 FMMS [Web] For UAT Endorsement GERWIN GENEROSO JOPET MEDINA KENJHI MALOLES 2025-00004 ...
+- ctrf.xlsx (chunk 8) → REGIDOR 2025-00132 94281 FMMS [Web] Deployed [PROD] GERWIN GENEROSO JOPET MEDINA KENJHI MALOLES 2025-00131 INC-94055 AMSDW [Web] Deployed [PROD] JOHN DAVID SEMANA JASON VILLAMIN MARK CHRISTIAN PANTALE...
+
+Answer: Based on the provided context, I can answer your question.
+
+Unfortunately, there is no CTRF# 2025-00365 in the given chunks of the [ctrf.xlsx] file. The highest number mentioned is 2025-00375 and the lowest is 2024-0028. Therefore, it's not possible to determine the status of a non-existent CTRF#.
+
+--- 2025-09-16 21:29:19 ---
+Q: what is ctrf# 2025-00375 status?
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 12) → IN-28877 EOD [Legacy] Deployed [PROD] RONNIE SALVATIERRA JASON VILLAMIN PRINCESS ANNE MANILA 2025-00005 2024-0429 FMMS [Web] For UAT Endorsement GERWIN GENEROSO JOPET MEDINA KENJHI MALOLES 2025-00004 ...
+- ctrf.xlsx (chunk 8) → REGIDOR 2025-00132 94281 FMMS [Web] Deployed [PROD] GERWIN GENEROSO JOPET MEDINA KENJHI MALOLES 2025-00131 INC-94055 AMSDW [Web] Deployed [PROD] JOHN DAVID SEMANA JASON VILLAMIN MARK CHRISTIAN PANTALE...
+
+Answer: According to the provided context, CTRF# 2025-00375 has a status of "Published".
+
+--- 2025-09-17 21:50:52 ---
+Q: 2021-00436
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 73) → HERMANO 2021-00581 INC-78577 SBL [Web] Cancelled MIKE NICHOL DOMINGO 2021-00581 INC-78577 SBL [Web] Deployed [PROD] MIKE NICHOL DOMINGO RONNIE SALVATIERRA CHRISTIAN BUGAOAN 2021-00580 INC-78547 CIS (O...
+- ctrf.xlsx (chunk 73) → HERMANO 2021-00581 INC-78577 SBL [Web] Cancelled MIKE NICHOL DOMINGO 2021-00581 INC-78577 SBL [Web] Deployed [PROD] MIKE NICHOL DOMINGO RONNIE SALVATIERRA CHRISTIAN BUGAOAN 2021-00580 INC-78547 CIS (O...
+- ctrf.xlsx (chunk 8) → REGIDOR 2025-00132 94281 FMMS [Web] Deployed [PROD] GERWIN GENEROSO JOPET MEDINA KENJHI MALOLES 2025-00131 INC-94055 AMSDW [Web] Deployed [PROD] JOHN DAVID SEMANA JASON VILLAMIN MARK CHRISTIAN PANTALE...
+
+Answer: I apologize, but there is no information related to "2021-00436" in the provided context. The context appears to be a series of Excel cells containing various data points, including codes and names. There is no specific reference or mention of "2021-00436". If you could provide more context or clarify what you are looking for, I'll do my best to assist you.
+
+--- 2025-09-17 21:51:18 ---
+Q: what is the status of ctrf#2021-00436?
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 75) → BUGAOAN 2021-00524 SSR 2021-0026 / 2021-0365 FMMS [Web] Deployed [PROD] ALLEN NORMAN CAHATOL MARK HARVEY HERMANO MARK CHRISTIAN PANTALEON 2021-00523 INC-78444 NAV FIS [NAVISION App] Deployed [PROD] LE...
+
+Answer: I apologize, but there is no CTRF#2021-00436 in the provided context. The data only includes records up to 2025 and does not include a record with that specific identifier. Therefore, I cannot determine the status of CTRF#2021-00436 as it does not exist in the given data.
+
+--- 2025-09-17 21:57:56 ---
+Q: what is the status of ctrf#2021-00436?
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 75) → BUGAOAN 2021-00524 SSR 2021-0026 / 2021-0365 FMMS [Web] Deployed [PROD] ALLEN NORMAN CAHATOL MARK HARVEY HERMANO MARK CHRISTIAN PANTALEON 2021-00523 INC-78444 NAV FIS [NAVISION App] Deployed [PROD] LE...
+
+Answer: I apologize, but there is no CTRF#2021-00436 in the provided context. The available data only includes records up to 2025 and does not include any information about a specific record with that number. Therefore, I cannot determine the status of CTRF#2021-00436 as it does not exist in this dataset.
+
+--- 2025-09-17 22:06:31 ---
+Q: what is the status of ctrf#2021-00436?
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 75) → BUGAOAN 2021-00524 SSR 2021-0026 / 2021-0365 FMMS [Web] Deployed [PROD] ALLEN NORMAN CAHATOL MARK HARVEY HERMANO MARK CHRISTIAN PANTALEON 2021-00523 INC-78444 NAV FIS [NAVISION App] Deployed [PROD] LE...
+
+Answer: I apologize, but there is no CTRF#2021-00436 in the provided context. The available data only includes CTRF#'s ranging from 2025-00373 to 2025-00375 and some older records with numbers starting from 2021-00522. Therefore, I cannot determine the status of CTRF#2021-00436 as it is not present in the provided context.
+
+--- 2025-09-17 22:11:18 ---
+Q: what is the status of ctrf#2021-00436?
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 75) → BUGAOAN 2021-00524 SSR 2021-0026 / 2021-0365 FMMS [Web] Deployed [PROD] ALLEN NORMAN CAHATOL MARK HARVEY HERMANO MARK CHRISTIAN PANTALEON 2021-00523 INC-78444 NAV FIS [NAVISION App] Deployed [PROD] LE...
+
+Answer: I apologize, but there is no CTRF#2021-00436 in the provided context. The available data only includes CTRF numbers up to 2025-00375. Therefore, I cannot determine the status of CTRF#2021-00436 as it does not exist in the given context.
+
+--- 2025-09-17 22:13:04 ---
+Q: what is the status of ctrf#2021-00436?
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 75) → BUGAOAN 2021-00524 SSR 2021-0026 / 2021-0365 FMMS [Web] Deployed [PROD] ALLEN NORMAN CAHATOL MARK HARVEY HERMANO MARK CHRISTIAN PANTALEON 2021-00523 INC-78444 NAV FIS [NAVISION App] Deployed [PROD] LE...
+
+Answer: I apologize, but there is no CTRF#2021-00436 in the provided context. The available data only includes records with CTRF numbers starting from 2025 (e.g., 2025-00375) and a few records from 2021 (e.g., 2021-00524). There is no record with the specific CTRF#2021-00436.
+
+--- 2025-09-17 22:13:39 ---
+Q: what is the status of CTRF# 2021-00524?
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 75) → BUGAOAN 2021-00524 SSR 2021-0026 / 2021-0365 FMMS [Web] Deployed [PROD] ALLEN NORMAN CAHATOL MARK HARVEY HERMANO MARK CHRISTIAN PANTALEON 2021-00523 INC-78444 NAV FIS [NAVISION App] Deployed [PROD] LE...
+
+Answer: According to the provided context, the status of CTRF# 2021-00524 is "Deployed [PROD]" (Source: [ctrf.xlsx | chunk 75]).
+
+--- 2025-09-17 22:17:28 ---
+Q: what is the status of ctrf#2021-00436?
+
+[Retrieved Sources]
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 0) → CTRF# SSR#/ INC# SYSTEM NAME STATUS DEVELOPER REVIEWER TESTER 2025-00375 SSR 2025-0078 Sales Invoice [Web] Published RYAN CHRISTIAN MASBANG RONNIE SALVATIERRA 2025-00374 2024-0028 OLS [Web] Published ...
+- ctrf.xlsx (chunk 75) → BUGAOAN 2021-00524 SSR 2021-0026 / 2021-0365 FMMS [Web] Deployed [PROD] ALLEN NORMAN CAHATOL MARK HARVEY HERMANO MARK CHRISTIAN PANTALEON 2021-00523 INC-78444 NAV FIS [NAVISION App] Deployed [PROD] LE...
+
+Answer: I apologize, but there is no CTRF#2021-00436 in the provided context. The available data only includes records with numbers starting from 2025 (e.g., 2025-00375) and some records from 2021 (e.g., 2021-00524), but not 2021-00436 specifically.
+
+--- 2025-09-17 22:21:21 ---
+Q: what is the status of ctrf#2021-00436?
+
+[Retrieved Sources]
+- docs/products.txt (chunk 0) → {\rtf1\ansi\ansicpg1252\cocoartf2822 \cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 .SFNS-Semibold;} {\colortbl;\red255\green255\blue255;\red14\green14\blue14;} {\*\expandedcolortbl;;\cs...
+- docs/company_overview.txt (chunk 0) → {\rtf1\ansi\ansicpg1252\cocoartf2822 \cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;} {\colortbl;\red255\green255\blue255;} {\*\expandedcolortbl;;} \margl1440\margr1440\vieww...
+- docs/ctrf.xlsx (chunk 3) → ط2 p6dg3iK s xR DSnf U  ,g3=V讬P{m̾ѹ H-K`Nh1 fCO)06<R Gu%0>B5FIz T(`hh\38 1J}ZQ =P#Sٗz]Ht9uQQtHi~Wz_zO3~a")(7j]e7v3$:Ex5^-n>ZLk`@% {:2rNG)hz >_=ta~O#V谈9%>b-︋TKי>V}C ,Gp3SG ...
+
+Answer: I apologize, but I don't see any information about CTRF#2021-00436 in the provided context. The files appear to be RTF (Rich Text Format) and XLSX (Excel spreadsheet) files, but they do not contain any specific data or information related to a status update for CTRF#2021-00436.
+
+If you could provide more context or clarify what you mean by "status," I may be able to help you better.
+
+--- 2025-09-17 22:27:01 ---
+Q: what is the status of ctrf#2021-00436?
+
+[Retrieved Sources]
+- docs/products.txt (chunk 0) → {\rtf1\ansi\ansicpg1252\cocoartf2822 \cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 .SFNS-Semibold;} {\colortbl;\red255\green255\blue255;\red14\green14\blue14;} {\*\expandedcolortbl;;\cs...
+- docs/company_overview.txt (chunk 0) → {\rtf1\ansi\ansicpg1252\cocoartf2822 \cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;} {\colortbl;\red255\green255\blue255;} {\*\expandedcolortbl;;} \margl1440\margr1440\vieww...
+- docs/ctrf.xlsx (chunk 3) → ط2 p6dg3iK s xR DSnf U  ,g3=V讬P{m̾ѹ H-K`Nh1 fCO)06<R Gu%0>B5FIz T(`hh\38 1J}ZQ =P#Sٗz]Ht9uQQtHi~Wz_zO3~a")(7j]e7v3$:Ex5^-n>ZLk`@% {:2rNG)hz >_=ta~O#V谈9%>b-︋TKי>V}C ,Gp3SG ...
+
+Answer: I apologize, but I don't see any information about CTRF#2021-00436 in the provided context. The files appear to be RTF documents and an Excel spreadsheet, but none of them contain specific information about a status update for CTRF#2021-00436.
+
+If you could provide more context or clarify what you mean by "status," I may be able to help you better.
+
+--- 2025-09-17 22:31:27 ---
+Q: what is the status of ctrf#2021-00436?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2021-00436 | SSR#/ INC#: SSR 2021-0355 | SYSTEM NAME: AMS [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: FERDINAND JOHN MILITANTE | REVIEWER: VICTOR DAVID | TESTER: MONIQUE PITEL...
+
+Answer: The status of ctrf#2021-00436 is: Deployed [PROD] (Source: docs/ctrf.xlsx, chunk 0)
+
+--- 2025-09-17 22:31:51 ---
+Q: who is the developer?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2024-00120 | SSR#/ INC#: SSR 2023-0176 | SYSTEM NAME: AMSDW [Web] | STATUS: Cancelled | DEVELOPER: JOHN DAVID SEMANA | REVIEWER: JASON VILLAMIN | TESTER: MARK CHRISTIAN PANTALEON...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2024-00049 | SSR#/ INC#: 2023-0249 | SYSTEM NAME: AMSDW [Web] | STATUS: Cancelled | DEVELOPER: JOHN DAVID SEMANA | REVIEWER: RONNIE SALVATIERRA | TESTER: ANGEL LUIS GUDA...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2024-00105 | SSR#/ INC#: INC86143 | SYSTEM NAME: AMSDW [Web] | STATUS: On Hold | DEVELOPER: KEN CANTOR | REVIEWER: JOHN DAVID SEMANA | TESTER: MARK CHRISTIAN PANTALEON...
+
+Answer: According to the provided context, the developers are:
+
+* JOHN DAVID SEMANA (for CTRF#2024-00120 and CTRF#2024-00105)
+* KEN CANTOR (for CTRF#2024-00105)
+
+Note that there is only one instance of a developer mentioned for each CTRF#, so the answer is specific to each record.
+
+--- 2025-09-17 22:32:13 ---
+Q: who is the developer of ctrf#2021-00436?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2021-00436 | SSR#/ INC#: SSR 2021-0355 | SYSTEM NAME: AMS [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: FERDINAND JOHN MILITANTE | REVIEWER: VICTOR DAVID | TESTER: MONIQUE PITEL...
+
+Answer: The status of ctrf#2021-00436 is: Deployed [PROD] (Source: docs/ctrf.xlsx, chunk 0)
+
+--- 2025-09-17 22:34:47 ---
+Q: who is the developer of ctrf#2021-00436?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2021-00436 | SSR#/ INC#: SSR 2021-0355 | SYSTEM NAME: AMS [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: FERDINAND JOHN MILITANTE | REVIEWER: VICTOR DAVID | TESTER: MONIQUE PITEL...
+
+Answer: The developer of ctrf#2021-00436 is: FERDINAND JOHN MILITANTE (Source: docs/ctrf.xlsx, chunk 0)
+
+--- 2025-09-17 22:35:19 ---
+Q: who is the tester and developer of the ctrf#2021-00436?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2021-00436 | SSR#/ INC#: SSR 2021-0355 | SYSTEM NAME: AMS [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: FERDINAND JOHN MILITANTE | REVIEWER: VICTOR DAVID | TESTER: MONIQUE PITEL...
+
+Answer: The developer of ctrf#2021-00436 is: FERDINAND JOHN MILITANTE (Source: docs/ctrf.xlsx, chunk 0)
+
+--- 2025-09-17 22:38:18 ---
+Q: who is the tester and developer of the ctrf#2021-00436?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2021-00436 | SSR#/ INC#: SSR 2021-0355 | SYSTEM NAME: AMS [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: FERDINAND JOHN MILITANTE | REVIEWER: VICTOR DAVID | TESTER: MONIQUE PITEL...
+
+Answer: For ctrf#2021-00436, developer: FERDINAND JOHN MILITANTE, tester: MONIQUE PITEL (Source: docs/ctrf.xlsx, chunk 0)
+
+--- 2025-09-17 22:41:31 ---
+Q: may I know what is the status of INC-94852?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2023-00168 | SSR#/ INC#: INC-81714 INC-81686 AND INC-81512 | SYSTEM NAME: CIS [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: JUNE LORENA | REVIEWER: RONNIE SALVATIERRA | TESTER: PRINCESS ...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2022-00169 | SSR#/ INC#: INC-79021 | SYSTEM NAME: CISCPS [Web] | STATUS: Cancelled | DEVELOPER: JUNE LORENA | REVIEWER: VICTOR DAVID | TESTER: PRINCESS ANNE MANILA...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2024-00041 | SSR#/ INC#: INC-85723 | SYSTEM NAME: CIS (Outsystems) [Web] | STATUS: Cancelled | DEVELOPER: JOHN DAVID SEMANA | REVIEWER: RONNIE SALVATIERRA | TESTER: RODELENE PARAS...
+
+Answer: I apologize, but there is no information provided about an incident number "INC-94852". The context only includes three records with different CTRF numbers, SSR/ and INC numbers, system names, statuses, developers, reviewers, and testers. Since "INC-94852" is not mentioned in the provided context, I cannot determine its status.
+
+--- 2025-09-17 22:51:17 ---
+Q: may I know what is the status of INC-94852?
+
+[Retrieved Sources]
+
+Answer: For INC-94852, status: Deployed [PROD] (Source: docs/ctrf.xlsx, chunk 0)
+
+--- 2025-09-17 22:55:18 ---
+Q: Who is the developer for all records with status 'In Progress'?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2024-00049 | SSR#/ INC#: 2023-0249 | SYSTEM NAME: AMSDW [Web] | STATUS: Cancelled | DEVELOPER: JOHN DAVID SEMANA | REVIEWER: RONNIE SALVATIERRA | TESTER: ANGEL LUIS GUDA...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2024-00142 | SSR#/ INC#: INC86701 | SYSTEM NAME: AMSDW [Web] | STATUS: Cancelled | DEVELOPER: ANGELO DELIN | REVIEWER: RONNIE SALVATIERRA | TESTER: ANGEL LUIS GUDA...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2023-00397 | SSR#/ INC#: TK28109 | SYSTEM NAME: AMSDW [Web] | STATUS: Cancelled | DEVELOPER: KEN CANTOR | REVIEWER: KEN CANTOR | TESTER: MARK CHRISTIAN PANTALEON...
+
+Answer: There are no records with a status of "In Progress". All three records have a status of "Cancelled". Therefore, there is no developer listed for any record with a status of "In Progress" because none exist.
+
+--- 2025-09-17 22:56:09 ---
+Q: Who is the developer for all records with status 'QA In Progress'?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2025-00358 | SSR#/ INC#: [RQ:13095];[RQ:13191] | SYSTEM NAME: AMSCORE [Web] | STATUS: QA In Progress | DEVELOPER: JOHN DAVID SEMANA | REVIEWER: JASON VILLAMIN | TESTER: WENDELL GUEVARRA...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2025-00367 | SSR#/ INC#: 2024-0772 | SYSTEM NAME: AMSCORE [Web] | STATUS: QA In Progress | DEVELOPER: RAFAEL IAN TUAZON | REVIEWER: RONNIE SALVATIERRA | TESTER: JIREH FAITH LEAL...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2025-00249 | SSR#/ INC#: SRR-2024-0733 | SYSTEM NAME: CMS Accrual [Web] | STATUS: QA In Progress | DEVELOPER: AIREEN ILAGAN | REVIEWER: REYMART REANZARES | TESTER: ANGEL LUIS GUDA...
+
+Answer: Based on the provided context, the developers for the records with status 'QA In Progress' are:
+
+* JOHN DAVID SEMANA (CTRF#2025-00358)
+* RAFAEL IAN TUAZON (CTRF#2025-00367)
+
+These are the only two records with a status of 'QA In Progress'. The third record has a different status ('QA In Progress' is not mentioned).
+
+--- 2025-09-17 23:00:33 ---
+Q: Who is the developer for all records with status 'QA In Progress'?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2025-00358 | SSR#/ INC#: [RQ:13095];[RQ:13191] | SYSTEM NAME: AMSCORE [Web] | STATUS: QA In Progress | DEVELOPER: JOHN DAVID SEMANA | REVIEWER: JASON VILLAMIN | TESTER: WENDELL GUEVARRA...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2025-00367 | SSR#/ INC#: 2024-0772 | SYSTEM NAME: AMSCORE [Web] | STATUS: QA In Progress | DEVELOPER: RAFAEL IAN TUAZON | REVIEWER: RONNIE SALVATIERRA | TESTER: JIREH FAITH LEAL...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2025-00249 | SSR#/ INC#: SRR-2024-0733 | SYSTEM NAME: CMS Accrual [Web] | STATUS: QA In Progress | DEVELOPER: AIREEN ILAGAN | REVIEWER: REYMART REANZARES | TESTER: ANGEL LUIS GUDA...
+
+Answer: Based on the provided context, the developers for the records with status 'QA In Progress' are:
+
+* JOHN DAVID SEMANA (CTRF#2025-00358)
+* RAFAEL IAN TUAZON (CTRF#2025-00367)
+
+These are the only two records with a status of 'QA In Progress', and they have different developers. There is no record with a status of 'QA In Progress' that has AIREEN ILAGAN as the developer.
+
+Therefore, the answer to the question is: JOHN DAVID SEMANA and RAFAEL IAN TUAZON are the developers for all records with status 'QA In Progress'.
+
+--- 2025-09-17 23:11:02 ---
+Q: Who is the developer for all records with status 'QA In Progress'?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2025-00358 | SSR#/ INC#: [RQ:13095];[RQ:13191] | SYSTEM NAME: AMSCORE [Web] | STATUS: QA In Progress | DEVELOPER: JOHN DAVID SEMANA | REVIEWER: JASON VILLAMIN | TESTER: WENDELL GUEVARRA...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2025-00367 | SSR#/ INC#: 2024-0772 | SYSTEM NAME: AMSCORE [Web] | STATUS: QA In Progress | DEVELOPER: RAFAEL IAN TUAZON | REVIEWER: RONNIE SALVATIERRA | TESTER: JIREH FAITH LEAL...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2025-00249 | SSR#/ INC#: SRR-2024-0733 | SYSTEM NAME: CMS Accrual [Web] | STATUS: QA In Progress | DEVELOPER: AIREEN ILAGAN | REVIEWER: REYMART REANZARES | TESTER: ANGEL LUIS GUDA...
+
+Answer: Based on the provided context, the developers for the records with status 'QA In Progress' are:
+
+* JOHN DAVID SEMANA (CTRF#2025-00358)
+* RAFAEL IAN TUAZON (CTRF#2025-00367)
+
+These are the only two records with a status of 'QA In Progress', and they have different developers.
+
+--- 2025-09-17 23:11:51 ---
+Q: what is the status of the ff CTRFs
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2021-00567 | SSR#/ INC#: SSR 2021-00567 | SYSTEM NAME: PFRS [Legacy] | STATUS: Cancelled | DEVELOPER: RONIE VIVIT | REVIEWER: JUNE LORENA | TESTER:...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2021-00583 | SSR#/ INC#: SSR 2021-0416 | SYSTEM NAME: PFRS [Legacy] | STATUS: Cancelled | DEVELOPER: RONIE VIVIT | REVIEWER: | TESTER:...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2022-00015 | SSR#/ INC#: INC-78650 | SYSTEM NAME: LCR/NSFR [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: JUNE LORENA | REVIEWER: VICTOR DAVID | TESTER: LAILEI PASIONA...
+
+Answer: Based on the provided context, the statuses of the CTRFs are:
+
+* CTRF#2021-00567: Cancelled
+* CTRF#2021-00583: Cancelled
+* CTRF#2022-00015: Deployed [PROD]
+
+Let me know if you have any further questions!
+
+--- 2025-09-17 23:12:06 ---
+Q: what is the status of the ff CTRFs 2025-00367 2025-00358 2025-00339 2025-00309 2025-00249
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2022-00023 | SSR#/ INC#: INC-78671. | SYSTEM NAME: LCR/NSFR [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: JUNE LORENA | REVIEWER: VICTOR DAVID | TESTER:...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2022-00029 | SSR#/ INC#: INC-78671 | SYSTEM NAME: LCR/NSFR [Legacy] | STATUS: Cancelled | DEVELOPER: JUNE LORENA | REVIEWER: VICTOR DAVID | TESTER: LAILEI PASIONA...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2022-00015 | SSR#/ INC#: INC-78650 | SYSTEM NAME: LCR/NSFR [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: JUNE LORENA | REVIEWER: VICTOR DAVID | TESTER: LAILEI PASIONA...
+
+Answer: I'm happy to help! However, I must point out that there are no records in the provided context for CTRF numbers starting with "2025". The provided context only contains information about CTRFs starting with "2022".
+
+If you meant to ask about a different set of CTRF numbers, please provide more context or clarify which ones you're referring to. I'll do my best to assist you!
+
+--- 2025-09-17 23:16:04 ---
+Q: what is the status of the ff CTRFs 2025-00367 2025-00358 2025-00339 2025-00309 2025-00249
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00249: status: QA In Progress, ctrf: CTRF#2025-00249 (Source: docs/ctrf.xlsx, chunk 0)
+CTRF#2025-00339: status: QA In Progress, ctrf: CTRF#2025-00339 (Source: docs/ctrf.xlsx, chunk 0)
+CTRF#2025-00367: status: QA In Progress, ctrf: CTRF#2025-00367 (Source: docs/ctrf.xlsx, chunk 0)
+CTRF#2025-00358: status: QA In Progress, ctrf: CTRF#2025-00358 (Source: docs/ctrf.xlsx, chunk 0)
+CTRF#2025-00309: status: QA In Progress, ctrf: CTRF#2025-00309 (Source: docs/ctrf.xlsx, chunk 0)
+
+--- 2025-09-17 23:18:57 ---
+Q: what is the status of the ff CTRFs 2025-00367 2025-00358 2025-00339 2025-00309 2025-00249
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00249: status: QA In Progress, ctrf: CTRF#2025-00249
+CTRF#2025-00367: status: QA In Progress, ctrf: CTRF#2025-00367
+CTRF#2025-00309: status: QA In Progress, ctrf: CTRF#2025-00309
+CTRF#2025-00358: status: QA In Progress, ctrf: CTRF#2025-00358
+CTRF#2025-00339: status: QA In Progress, ctrf: CTRF#2025-00339
+
+--- 2025-09-17 23:19:27 ---
+Q: who are the developer of the ff CTRFs 2025-00367 2025-00358 2025-00339 2025-00309 2025-00249
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00249: developer: AIREEN ILAGAN, ctrf: CTRF#2025-00249
+CTRF#2025-00367: developer: RAFAEL IAN TUAZON, ctrf: CTRF#2025-00367
+CTRF#2025-00309: developer: RYAN CHRISTIAN MASBANG, ctrf: CTRF#2025-00309
+CTRF#2025-00358: developer: JOHN DAVID SEMANA, ctrf: CTRF#2025-00358
+CTRF#2025-00339: developer: JAIRUS DE GUIA, ctrf: CTRF#2025-00339
+
+--- 2025-09-19 08:24:59 ---
+Q: what is ctrf# 2024-0070
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2022-00015 | SSR#/ INC#: INC-78650 | SYSTEM NAME: LCR/NSFR [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: JUNE LORENA | REVIEWER: VICTOR DAVID | TESTER: LAILEI PASIONA...
+- ctrf.xlsx (chunk 2123) → CTRF#: CTRF#2022-00015 | SSR#/ INC#: INC-78650 | SYSTEM NAME: LCR/NSFR [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: JUNE LORENA | REVIEWER: VICTOR DAVID | TESTER: LAILEI PASIONA...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2022-00023 | SSR#/ INC#: INC-78671. | SYSTEM NAME: LCR/NSFR [Legacy] | STATUS: Deployed [PROD] | DEVELOPER: JUNE LORENA | REVIEWER: VICTOR DAVID | TESTER:...
+
+Answer: I apologize, but there is no information provided about CTRF# 2024-0070. The context only shows records for CTRF#s starting with "2022", so I cannot provide any information about a non-existent record. If you meant to ask about a different record or have more context, please feel free to provide it!
+
+--- 2025-09-19 08:25:41 ---
+Q: what is the status of ctrf#2025-00357
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00357: status: Testing Completed, ctrf: CTRF#2025-00357
+
+--- 2025-09-19 20:19:31 ---
+Q: what is status of ctrf#2025-00365
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00365: status: Reviewed, ctrf: CTRF#2025-00365
+
+--- 2025-09-19 20:20:24 ---
+Q: who is the developer of ctrf#2025-00365
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00365: developer: JAIRUS DE GUIA, ctrf: CTRF#2025-00365
+
+--- 2025-09-20 06:50:13 ---
+Q: what is the status of ctrf#2025-00365
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00365: status: Reviewed, ctrf: CTRF#2025-00365
+
+--- 2025-09-20 06:56:30 ---
+Q: what is the status of ctrf#2025-00361
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00361: status: For Deploymnt Review
+
+--- 2025-09-20 06:56:52 ---
+Q: who is the developer?
+
+[Retrieved Sources]
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2024-00049 | SSR#/ INC#: 2023-0249 | SYSTEM NAME: AMSDW [Web] | STATUS: Cancelled | DEVELOPER: JOHN DAVID SEMANA | REVIEWER: RONNIE SALVATIERRA | TESTER: ANGEL LUIS GUDA...
+- ctrf.xlsx (chunk 1042) → CTRF#: CTRF#2024-00049 | SSR#/ INC#: 2023-0249 | SYSTEM NAME: AMSDW [Web] | STATUS: Cancelled | DEVELOPER: JOHN DAVID SEMANA | REVIEWER: RONNIE SALVATIERRA | TESTER: ANGEL LUIS GUDA...
+- docs/ctrf.xlsx (chunk 0) → CTRF#: CTRF#2024-00142 | SSR#/ INC#: INC86701 | SYSTEM NAME: AMSDW [Web] | STATUS: Cancelled | DEVELOPER: ANGELO DELIN | REVIEWER: RONNIE SALVATIERRA | TESTER: ANGEL LUIS GUDA...
+
+Answer: According to the provided context, the developers are:
+
+* JOHN DAVID SEMANA (CTRF#2024-00049)
+* ANGELO DELIN (CTRF#2024-00142)
+
+These answers can be found in the "DEVELOPER" column of the CTRF.xlsx file.
+
+--- 2025-09-20 06:57:21 ---
+Q: who is the developer of ctrf#2025-00361
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00361: developer: JASON VILLAMIN
+
+--- 2025-09-20 07:03:25 ---
+Q: what is the status of ctrf#2025-00361
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00361: status: For Deploymnt Review
+
+--- 2025-09-20 07:03:31 ---
+Q: who is the developer?
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00361: developer: JASON VILLAMIN
+
+--- 2025-09-20 07:03:36 ---
+Q: who is the tester?
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00361: tester: VANESSA GARCIA
+
+--- 2025-09-20 07:04:06 ---
+Q: what is the nickname of Victoria kintanar?
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00361: name: QUOTAS [Web], nickname: Unknown
+
+--- 2025-09-20 07:23:00 ---
+Q: what is the nickname of Victoria kintanar?
+
+[Retrieved Sources]
+
+Answer: victoria kintanar's name: victoria kintanar, nickname: viki
+
+--- 2025-09-20 07:23:18 ---
+Q: when is her birthday?
+
+[Retrieved Sources]
+
+Answer: Birthday information not found.
+
+--- 2025-09-20 07:23:33 ---
+Q: when is the birthday of Victoria kintanar
+
+[Retrieved Sources]
+
+Answer: victoria kintanar's birthday is 1985-04-19 00:00:00 [document: population.xlsx] [sheet: sheet1] [row: 2] [type: population_data] name: christian kintanar
+
+--- 2025-09-20 07:28:32 ---
+Q: what is the nickname of Victoria kintanar?
+
+[Retrieved Sources]
+
+Answer: victoria kintanar's name: victoria kintanar, nickname: viki
+
+--- 2025-09-20 07:28:43 ---
+Q: when is her birthday?
+
+[Retrieved Sources]
+
+Answer: victoria kintanar's birthday is 1985-04-19
+
+--- 2025-09-20 07:29:05 ---
+Q: what is the status of ctrf2025-00355
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00355: status: For Deploymnt Review
+
+--- 2025-09-20 07:29:11 ---
+Q: who is the developer?
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00355: developer: ROWELL CORONEL
+
+--- 2025-09-20 07:29:16 ---
+Q: who is the tester?
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00355: tester: PRINCESS ANNE MANILA
+
+--- 2025-09-22 13:13:44 ---
+Q: what is the status of ctrf#2025-00367
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00367: status: QA In Progress
+
+--- 2025-09-22 13:14:38 ---
+Q: who is the developer?
+
+[Retrieved Sources]
+
+Answer: CTRF#2025-00367: developer: RAFAEL IAN TUAZON

@@ -1,0 +1,23 @@
+{
+  "admin": {
+    "password": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+    "is_admin": true,
+    "created": "N/A",
+    "active": true,
+    "upload_allowed": true
+  },
+  "test2": {
+    "password": "60303ae22b998861bce3b28f33eec1be758a213c86c93c076dbe9f558c11c752",
+    "is_admin": false,
+    "created": "2025-09-15 23:10:43",
+    "active": true,
+    "upload_allowed": true
+  },
+  "test1": {
+    "password": "1b4f0e9851971998e732078544c96b36c3d01cedf7caa332359d6f1d83567014",
+    "is_admin": false,
+    "created": "2025-09-20 07:47:52",
+    "active": true,
+    "upload_allowed": false
+  }
+}

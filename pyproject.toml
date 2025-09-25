@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "kb-bot"
+version = "0.1.0"
+description = "A Flask-based knowledge base chatbot using Llama 3 and FAISS."
+authors = ["Your Name <your@email.com>"]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<4.0"
+flask = "*"
+faiss-cpu = "*"
+sentence-transformers = "*"
+numpy = "*"
+pickle5 = "*"
+requests = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
